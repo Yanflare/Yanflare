@@ -12,7 +12,7 @@ I like small programs that solve one problem correctly — tested, versioned, an
 |------|-------------|
 | [kdev-deploy](https://github.com/Yanflare/kdev-deploy) | Self-hosted autonomous dev agent — ReAct loop, skills system, Warden/Nocturne scheduling |
 | [envdoc](https://github.com/Yanflare/envdoc) | Scans Python codebases for env var usage, auto-generates `.env.example` + Markdown config reference |
-| [llm-jsonfix](https://github.com/Yanflare/llm-jsonfix) | Repairs malformed LLM JSON output — trailing commas, fences, truncation, schema coercion |
+| [json-med](https://github.com/Yanflare/json-med) | Repairs malformed LLM JSON output — trailing commas, fences, truncation, schema coercion |
 | [tscheck-exports](https://github.com/Yanflare/tscheck-exports) | Finds unused exports and dead code across TypeScript projects, CI-ready JSON output |
 
 ---
